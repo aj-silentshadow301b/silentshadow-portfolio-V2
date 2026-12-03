@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">
+<title>CryptArc cipher vault emblem</title>
+<defs>
+ <linearGradient id="edge" x1="35" y1="25" x2="210" y2="215" gradientUnits="userSpaceOnUse"><stop stop-color="#eedcff"/><stop offset=".36" stop-color="#be63ff"/><stop offset="1" stop-color="#7022ed"/></linearGradient>
+ <linearGradient id="core" x1="80" y1="70" x2="166" y2="176" gradientUnits="userSpaceOnUse"><stop stop-color="#e2bbff"/><stop offset=".5" stop-color="#b026ff"/><stop offset="1" stop-color="#6733ff"/></linearGradient>
+ <radialGradient id="fill"><stop stop-color="#481376" stop-opacity=".65"/><stop offset="1" stop-color="#10091e" stop-opacity=".2"/></radialGradient>
+</defs>
+<path d="M120 13 211 65v110l-91 52-91-52V65Z" fill="url(#fill)" stroke="url(#edge)" stroke-width="2"/>
+<path d="m120 24 81 47v98l-81 47-81-47V71Z" stroke="#a354df" stroke-opacity=".4"/>
+<path d="m120 13 16 9M211 65v19m0 72v19l-17 10m-58 33-16 9-17-10m-74-42v-19m0-72V65l17-10m57-32 17-10" stroke="#e6c7ff" stroke-width="4"/>
+<circle cx="120" cy="120" r="76" stroke="#8d47c9" stroke-opacity=".7" stroke-dasharray="1 9" stroke-width="5"/>
+<circle cx="120" cy="120" r="66" stroke="#b55df4" stroke-opacity=".35"/>
+<path d="M67 83a65 65 0 0 1 91-18m16 97a65 65 0 0 1-91 15" stroke="#39ff14" stroke-width="2"/>
+<path d="m39 94 14 8v36l-14 8m162-52-14 8v36l14 8M94 39l8 14h36l8-14m-52 162 8-14h36l8 14" stroke="#9054c4" stroke-width="1.5"/>
+<path d="M155 84a48 48 0 1 0 0 72" stroke="url(#core)" stroke-width="13" stroke-linecap="square"/>
+<path d="m163 72-16 17 16 17m-16 28 16 17-16 17" stroke="#dcc1ff" stroke-width="3" stroke-linejoin="bevel"/>
+<path d="M120 96a12 12 0 0 0-7 22l-5 25h24l-5-25a12 12 0 0 0-7-22Z" fill="#39ff14"/>
+<path d="M120 151v16m-8-8h16" stroke="#39ff14" stroke-width="2"/>
+<g fill="#39ff14"><circle cx="120" cy="13" r="3"/><circle cx="211" cy="175" r="3"/><circle cx="29" cy="175" r="3"/></g>
+<g stroke="#c78df4" stroke-width="1.5"><path d="M56 75h10m-5-5v10m113 85h10m-5-5v10M70 185l7-7m-7 0 7 7M167 52l7 7m-7 0 7-7"/></g>
+</svg>
