@@ -37,9 +37,6 @@ function selectProject(id){
  const labLink=document.querySelector('#project-lab-link');
  labLink.hidden=!p.url;
  if(p.url)labLink.href=p.url;else labLink.removeAttribute('href');
- const repoLink=document.querySelector('#project-repo-link');
- repoLink.hidden=!p.repo;
- if(p.repo)repoLink.href=p.repo;
 }
 selectProject('blackbulls');
 document.querySelectorAll('.project-pick').forEach(b=>{
