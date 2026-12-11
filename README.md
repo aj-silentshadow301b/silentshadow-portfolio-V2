@@ -20,8 +20,8 @@ Publish the contents of this folder as a static site with GitHub Pages, Netlify,
 
 - Contact links are configured for LinkedIn, GitHub, and email.
 - The project index leads with the public Black Bulls Crypto and Marineford Mart repositories.
-- S.H.A.D.O.W., Sheringen Eye, Anime CTF Web, and Base64 Sudoku remain labeled as reference concepts until their source is available.
+- S.H.A.D.O.W. and Sheringen Eye document the working URL-analysis prototype and distinguish it from the broader roadmap. Anime CTF Web and Base64 Sudoku are reference concepts.
 - Add research findings only after review for accuracy and sensitive information.
 
-The supplied purple sigil is preserved in `assets/silent-shadow-sigil-source.webp`. Three vector drawn katana are layered over it in `assets/silent-shadow-katana.svg`, which is used throughout the site. The two public project case studies use repository-backed details. Remaining concept cards and the S.H.A.D.O.W. dashboard are labeled unverified or illustrative; the dashboard does not perform scans.
+The supplied purple sigil is preserved in `assets/silent-shadow-sigil-source.webp`. Three vector drawn katana are layered over it in `assets/silent-shadow-katana.svg`, which is used throughout the site. Project case studies distinguish working features from design concepts. The portfolio’s S.H.A.D.O.W. diagram and simulated dashboard do not run scans; use the case study’s demo link to try the separate web app.
 
